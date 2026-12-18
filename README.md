@@ -1,4 +1,4 @@
-# xfce4-ddc-slider
+# ddc-slider
 
 DDC/CI 経由でモニターの輝度を調整する、最小限の Xfce パネルプラグインです。
 輝度の読み書きには `ddcutil` を使います。
