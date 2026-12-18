@@ -1,0 +1,11 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=DDC Brightness Slider
+Name[ja]=DDC 輝度スライダー
+Comment=Adjust monitor brightness via DDC/CI (ddcutil)
+Comment[ja]=DDC/CI (ddcutil) でモニターの輝度を調整
+Icon=display-brightness
+X-XFCE-Module=ddc-slider
+X-XFCE-Internal=false
+X-XFCE-API=2.0
