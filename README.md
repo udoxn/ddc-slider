@@ -1,21 +1,24 @@
 # ddc-slider
 
-DDC/CI 経由でモニターの輝度を調整する、最小限の Xfce パネルプラグインです。
-輝度の読み書きには `ddcutil` を使います。
+English | [日本語](README.ja.md)
 
-## 機能
+A minimal Xfce panel plugin that adjusts monitor brightness over DDC/CI.
+It uses `ddcutil` to read and write the brightness.
 
-- パネルのアイコンをクリックすると、ディスプレイ名と横向きの輝度スライダーを表示
-- アイコンやスライダーの上でマウスホイールを回すと、輝度を 5 ずつ変更 (上で明るく)
-- 最初に検出された DDC/CI 対応モニター 1 台が対象
+## Features
 
-## 必要なもの
+- Click the panel icon to show the display name and a horizontal brightness slider
+- Scroll the mouse wheel over the icon or the slider to change brightness in steps of 5 (up = brighter)
+- Controls the first DDC/CI capable monitor detected
+- User interface in English and Japanese (follows your locale)
 
-- `ddcutil` (一般ユーザーで `ddcutil detect` が使えるよう、`i2c` グループへの所属などを済ませておく)
-- ビルド用: `gcc`, `make`, `pkg-config`, `libxfce4panel-2.0` と `gtk+-3.0` の開発パッケージ
-  (Debian 系なら `libxfce4panel-2.0-dev`, `libgtk-3-dev`)
+## Requirements
 
-## ビルドとインストール
+- `ddcutil` (set it up so that a regular user can run `ddcutil detect`, e.g. by joining the `i2c` group)
+- For building: `gcc`, `make`, `pkg-config`, `gettext` (`msgfmt`), and the development packages for `libxfce4panel-2.0` and `gtk+-3.0`
+  (on Debian-based systems: `libxfce4panel-2.0-dev`, `libgtk-3-dev`, `gettext`)
+
+## Build and install
 
 ```sh
 make
@@ -23,10 +26,23 @@ sudo make install
 xfce4-panel -r
 ```
 
-その後、パネルの「新しいアイテムを追加」から「DDC 輝度スライダー」を追加します。
+Then add "DDC Brightness Slider" from the panel's "Add New Items" dialog.
 
-アンインストール:
+Uninstall:
 
 ```sh
 sudo make uninstall
 ```
+
+## Translations
+
+Translations live in `po/` as gettext `.po` files. After changing user-visible
+strings in `ddc-slider.c`, regenerate the template and merge it into the
+existing translations:
+
+```sh
+make update-po
+```
+
+To add a new language, copy `po/xfce4-ddc-slider.pot` to `po/<lang>.po`, fill in
+the translations, and add `Name[<lang>]` / `Comment[<lang>]` to `ddc-slider.desktop`.

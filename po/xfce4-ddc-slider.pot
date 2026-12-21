@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the xfce4-ddc-slider package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-ddc-slider\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 14:30+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ddc-slider.c:76 ddc-slider.c:196
+#, c-format
+msgid "Brightness %d%%"
+msgstr ""
+
+#: ddc-slider.c:80
+msgid "Cannot read brightness (ddcutil getvcp 10 failed)"
+msgstr ""
+
+#: ddc-slider.c:135
+msgid "No DDC/CI capable monitor found"
+msgstr ""
+
+#: ddc-slider.c:149
+msgid "ddcutil not found"
+msgstr ""
+
+#: ddc-slider.c:318
+msgid "DDC Brightness Slider"
+msgstr ""
+
+#: ddc-slider.c:319
+msgid "Adjust DDC/CI monitor brightness via ddcutil"
+msgstr ""
+
+#: ddc-slider.c:354
+msgid "Display"
+msgstr ""
+
+#: ddc-slider.c:371
+msgid "Detecting monitor…"
+msgstr ""
